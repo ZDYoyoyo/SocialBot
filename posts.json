@@ -112,9 +112,9 @@
       "JPA",
       "SQL"
     ],
-    "published": false,
-    "published_at": null,
-    "threads_post_id": null
+    "published": true,
+    "published_at": "2026-11-30T16:01:47+08:00",
+    "threads_post_id": "18170134684488081"
   },
   {
     "id": 10,
